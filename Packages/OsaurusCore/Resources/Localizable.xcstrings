@@ -998,7 +998,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%1$@ 请求移除 %2$@。将于%3$@生效。仅在是你本人操作时确认。如果不是，说明有人知道你的恢复短语：请在此之前从管理员设备更改它。"
+            "value" : "%1$@ 请求移除 %2$@。将于 %3$@ 生效。仅在是你本人操作时确认。如果不是，说明有人知道你的恢复短语：请在此之前从管理员设备更改它。"
           }
         },
         "zh-Hant" : {
@@ -1134,7 +1134,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%1$@ · %2$@ · 将于%3$@收到你的聊天"
+            "value" : "%1$@ · %2$@ · 将于 %3$@ 收到你的聊天"
           }
         },
         "zh-Hant" : {
@@ -1678,7 +1678,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@后过期"
+            "value" : "%@ 后过期"
           }
         },
         "zh-Hant" : {
@@ -5196,7 +5196,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "未配置%@工具。"
+            "value" : "未配置 %@ 工具。"
           }
         },
         "zh-Hant" : {
@@ -6680,7 +6680,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ 将于%2$@刷新。"
+            "value" : "%1$@ 将于 %2$@ 刷新。"
           }
         },
         "zh-Hant" : {
@@ -7073,7 +7073,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "在“接收”中至少添加一个允许的发件人地址或 @域名。"
+            "value" : "在“接收”中至少添加一个允许的发件人地址或 @ 域名。"
           }
         }
       }
@@ -15905,7 +15905,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "正在点击%@"
+            "value" : "正在点击 %@"
           }
         }
       }
@@ -17240,7 +17240,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "正在打开链接%@"
+            "value" : "正在打开链接 %@"
           }
         }
       }
@@ -19008,7 +19008,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "正在勾选%@"
+            "value" : "正在勾选 %@"
           }
         }
       }
@@ -20201,7 +20201,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "一个%@"
+            "value" : "一个 %@"
           }
         }
       }
@@ -25823,7 +25823,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "（位于%@）"
+            "value" : "（位于 %@）"
           }
         },
         "zh-Hant" : {
@@ -30199,7 +30199,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“%1$@” 将被永久删除。此操作无法撤销。"
+            "value" : "“%1$@”将被永久删除。此操作无法撤销。"
           }
         },
         "zh-Hant" : {
@@ -30233,7 +30233,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\"%1$@\"将被移除。对话会保留并移出项目。"
+            "value" : "“%1$@”将被移除。对话会保留并移出项目。"
           }
         },
         "zh-Hant" : {
@@ -33015,7 +33015,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@和%@"
+            "value" : "%@ 和 %@"
           }
         },
         "zh-Hant" : {
@@ -34896,7 +34896,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%2$@中的 %1$@"
+            "value" : "%2$@ 中的 %1$@"
           }
         },
         "zh-Hant" : {
@@ -35564,7 +35564,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ 未安装，或无法在此%2$@。请在“本地模型 → 图像”中安装，或为此步骤选择其他模型。"
+            "value" : "%1$@ 未安装，或无法在此 %2$@。请在“本地模型 → 图像”中安装，或为此步骤选择其他模型。"
           }
         },
         "zh-Hant" : {
@@ -50421,7 +50421,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 个设置匹配 “%@”"
+            "value" : "1 个设置匹配“%@”"
           }
         },
         "zh-Hant" : {
@@ -52064,7 +52064,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%2$@的 %1$@ 子文件夹"
+            "value" : "%2$@ 的 %1$@ 子文件夹"
           }
         },
         "zh-Hant" : {
@@ -56724,7 +56724,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "可访问%@"
+            "value" : "可访问 %@"
           }
         },
         "zh-Hant" : {
@@ -57474,7 +57474,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "操作 “%@” 不是标准操作名称，且永远不会被调用。"
+            "value" : "操作“%@”不是标准操作名称，且永远不会被调用。"
           }
         },
         "zh-Hant" : {
@@ -66549,7 +66549,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许%1$@读取%2$@？"
+            "value" : "允许 %1$@ 读取 %2$@？"
           }
         },
         "zh-Hant" : {
@@ -66583,7 +66583,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许%1$@在%2$@中保存？"
+            "value" : "允许 %1$@ 在 %2$@ 中保存？"
           }
         },
         "zh-Hant" : {
@@ -67030,7 +67030,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许电脑操控：在 %2$@ 中%1$@？"
+            "value" : "允许电脑操控：在 %2$@ 中 %1$@？"
           }
         },
         "zh-Hant" : {
@@ -68861,7 +68861,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已允许本次运行替换%@中的文件。"
+            "value" : "已允许本次运行替换 %@ 中的文件。"
           }
         },
         "zh-Hant" : {
@@ -69801,7 +69801,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "还会使用%@"
+            "value" : "还会使用 %@"
           }
         },
         "zh-Hant" : {
@@ -70202,7 +70202,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已始终允许替换%@中的文件。"
+            "value" : "已始终允许替换 %@ 中的文件。"
           }
         },
         "zh-Hant" : {
@@ -72967,7 +72967,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@中的任意位置"
+            "value" : "%@ 中的任意位置"
           }
         },
         "zh-Hant" : {
@@ -73001,7 +73001,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@中的任意位置"
+            "value" : "%@ 中的任意位置"
           }
         },
         "zh-Hant" : {
@@ -80422,7 +80422,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "自动模式使用可用空间与此缓存自身大小之和的30%。明确指定的百分比以磁盘总容量为基准，不受可用空间上限限制。这是缓存的最大大小，而不是预留空间。保存后会更新已加载的模型，无需卸载；降低的上限将在下次写入缓存时生效。"
+            "value" : "自动模式使用可用空间与此缓存自身大小之和的 30%。明确指定的百分比以磁盘总容量为基准，不受可用空间上限限制。这是缓存的最大大小，而不是预留空间。保存后会更新已加载的模型，无需卸载；降低的上限将在下次写入缓存时生效。"
           }
         },
         "zh-Hant" : {
@@ -82450,7 +82450,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 %@ 后取消回填 — %@ 已缓冲。运行「蒸馏待处理」以清空它们。"
+            "value" : "在 %@ 后取消回填 — %@ 已缓冲。运行“蒸馏待处理”以清空它们。"
           }
         },
         "zh-Hant" : {
@@ -98683,7 +98683,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择要为\"%@\"永久删除的内容。智能体本身会保留。此操作无法撤销。"
+            "value" : "选择要为“%@”永久删除的内容。智能体本身会保留。此操作无法撤销。"
           }
         },
         "zh-Hant" : {
@@ -118263,7 +118263,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已在%2$@中创建%1$@"
+            "value" : "已在 %2$@ 中创建 %1$@"
           }
         },
         "zh-Hant" : {
@@ -121737,7 +121737,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "若未回复，将于%@拒绝"
+            "value" : "若未回复，将于 %@ 拒绝"
           }
         },
         "zh-Hant" : {
@@ -152169,7 +152169,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@中的文件（会先询问你）"
+            "value" : "%@ 中的文件（会先询问你）"
           }
         },
         "zh-Hant" : {
@@ -160540,7 +160540,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "为智能体提供专用的设备端模型，用于编写和运行 AppleScript 来自动化此 Mac——控制访达、Safari、邮件、备忘录和系统事件等应用。在「智能体」标签页中按智能体启用；在下方下载模型以使其可用。"
+            "value" : "为智能体提供专用的设备端模型，用于编写和运行 AppleScript 来自动化此 Mac——控制访达、Safari、邮件、备忘录和系统事件等应用。在“智能体”标签页中按智能体启用；在下方下载模型以使其可用。"
           }
         },
         "zh-Hant" : {
@@ -166307,7 +166307,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最高覆盖率。 在模式规则的基础上，额外覆盖姓名、地址、日期以及自由格式的敏感信息。"
+            "value" : "最高覆盖率。在模式规则的基础上，额外覆盖姓名、地址、日期以及自由格式的敏感信息。"
           }
         },
         "zh-Hant" : {
@@ -212861,7 +212861,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "未及时回复%@"
+            "value" : "未及时回复 %@"
           }
         },
         "zh-Hant" : {
@@ -222907,7 +222907,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "不允许替换%@中的文件。"
+            "value" : "不允许替换 %@ 中的文件。"
           }
         },
         "zh-Hant" : {
@@ -267580,7 +267580,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "读取%@"
+            "value" : "读取 %@"
           }
         },
         "zh-Hant" : {
@@ -268244,7 +268244,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "读取自当前模型包的元数据，并显示在该聊天的「上下文预算」弹窗中。"
+            "value" : "读取自当前模型包的元数据，并显示在该聊天的“上下文预算”弹窗中。"
           }
         },
         "zh-Hant" : {
@@ -269338,7 +269338,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "读取%@"
+            "value" : "读取 %@"
           }
         },
         "zh-Hant" : {
@@ -279017,7 +279017,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "替换%@中的文件？"
+            "value" : "替换 %@ 中的文件？"
           }
         },
         "zh-Hant" : {
@@ -279191,7 +279191,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已在%2$@中替换%1$@"
+            "value" : "已在 %2$@ 中替换 %1$@"
           }
         },
         "zh-Hant" : {
@@ -279446,7 +279446,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已回复%@"
+            "value" : "已回复 %@"
           }
         },
         "zh-Hant" : {
@@ -289702,7 +289702,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "路由到 %@（名称 “%@”）"
+            "value" : "路由到 %@（名称“%@”）"
           }
         },
         "zh-Hant" : {
@@ -291225,7 +291225,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在你回复%@之前运行已结束"
+            "value" : "在你回复 %@ 之前运行已结束"
           }
         },
         "zh-Hant" : {
@@ -297780,7 +297780,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将结果保存到%@"
+            "value" : "将结果保存到 %@"
           }
         },
         "zh-Hant" : {
@@ -299100,7 +299100,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保存到%@"
+            "value" : "保存到 %@"
           }
         },
         "zh-Hant" : {
@@ -299134,7 +299134,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保存到%2$@中的 %1$@"
+            "value" : "保存到 %2$@ 中的 %1$@"
           }
         },
         "zh-Hant" : {
@@ -311669,7 +311669,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "把它分享给队友。任何人在 Osaurus 中打开它，都会以%@身份加入。"
+            "value" : "把它分享给队友。任何人在 Osaurus 中打开它，都会以 %@ 身份加入。"
           }
         },
         "zh-Hant" : {
@@ -340174,7 +340174,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "该定义至少需要一个端点（例如 “web”）。"
+            "value" : "该定义至少需要一个端点（例如“web”）。"
           }
         },
         "zh-Hant" : {
@@ -341227,7 +341227,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ID “%@” 已被内置提供商占用。请选择其他 ID。"
+            "value" : "ID“%@”已被内置提供商占用。请选择其他 ID。"
           }
         },
         "zh-Hant" : {
@@ -343167,7 +343167,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "对方未允许此工作流在%@中保存。"
+            "value" : "对方未允许此工作流在 %@ 中保存。"
           }
         },
         "zh-Hant" : {
@@ -348721,7 +348721,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此智能体拥有自己的隔离浏览器配置文件。在「设置」→「浏览器」中查看会话和登录状态。"
+            "value" : "此智能体拥有自己的隔离浏览器配置文件。在“设置”→“浏览器”中查看会话和登录状态。"
           }
         },
         "zh-Hant" : {
@@ -353052,7 +353052,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这将从配置文件中移除 “%@” 频道定义。其引用的钥匙串密钥不会被删除。"
+            "value" : "这将从配置文件中移除“%@”频道定义。其引用的钥匙串密钥不会被删除。"
           }
         },
         "zh-Hant" : {
@@ -355331,7 +355331,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此工作流将%@。"
+            "value" : "此工作流将 %@。"
           }
         },
         "zh-Hant" : {
@@ -356961,7 +356961,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "轻量且快速。 可检测姓名、地址以及 ID / 敏感信息。不支持日期检测。"
+            "value" : "轻量且快速。可检测姓名、地址以及 ID / 敏感信息。不支持日期检测。"
           }
         },
         "zh-Hant" : {
@@ -367679,7 +367679,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已更新 “%@”"
+            "value" : "已更新“%@”"
           }
         },
         "zh-Hant" : {
@@ -370669,7 +370669,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@使用"
+            "value" : "上次使用：%@"
           }
         },
         "zh-Hant" : {
@@ -370755,7 +370755,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "项目\"%1$@\"正在使用"
+            "value" : "项目“%1$@”正在使用"
           }
         },
         "zh-Hant" : {
@@ -384240,7 +384240,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在你回复%@之前已撤回"
+            "value" : "在你回复 %@ 之前已撤回"
           }
         },
         "zh-Hant" : {
@@ -388671,7 +388671,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你可以随时在「设置 → 隐私」中更改此设置。"
+            "value" : "你可以随时在“设置 → 隐私”中更改此设置。"
           }
         },
         "zh-Hant" : {
