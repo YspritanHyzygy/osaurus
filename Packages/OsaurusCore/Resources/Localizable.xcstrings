@@ -9620,7 +9620,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "允许智能体在勾选了“写入”的 Discord 频道中发帖。“频道”中的全局“发送”开关也必须打开。"
+            "value" : "允许智能体在勾选了“写入”的 Discord 频道中发送消息。“频道”中的全局“发送”开关也必须开启。"
           }
         }
       }
@@ -9648,7 +9648,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "允许智能体在勾选了“写入”的 Slack 频道中发帖。“频道”中的全局“发送”开关也必须打开。"
+            "value" : "允许智能体在勾选了“写入”的 Slack 频道中发送消息。“频道”中的全局“发送”开关也必须开启。"
           }
         }
       }
@@ -9676,7 +9676,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "允许智能体在勾选了“写入”的 Telegram 聊天中发帖。“频道”中的全局“发送”开关也必须打开。"
+            "value" : "允许智能体在勾选了“写入”的 Telegram 聊天中发送消息。“频道”中的全局“发送”开关也必须开启。"
           }
         }
       }
@@ -11303,7 +11303,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "智能体可以发帖的房间"
+            "value" : "智能体可以发送消息的房间"
           }
         }
       }
@@ -61532,7 +61532,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "因为有自动化为此频道运行此智能体，且该房间允许机器人发帖，所以自动添加。无需设置。"
+            "value" : "由于已有自动化为此频道运行该智能体，且该房间允许机器人发送消息，因此已自动添加，无需额外设置。"
           }
         },
         "zh-Hant" : {
@@ -93193,7 +93193,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "当 Slack 发送和全局发送开关开启时，智能体可以发帖的频道。"
+            "value" : "开启 Slack 发送和全局“发送”开关后，智能体可以发送消息的频道。"
           }
         },
         "zh-Hant" : {
@@ -93227,7 +93227,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "智能体可以发布的频道或线程。"
+            "value" : "智能体可以发送消息的频道或子区。"
           }
         },
         "zh-Hant" : {
@@ -93261,7 +93261,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "智能体可以读取和搜索的频道或线程。"
+            "value" : "智能体可以读取和搜索的频道或子区。"
           }
         },
         "zh-Hant" : {
@@ -98816,7 +98816,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择此智能体可以自行发帖的位置，以及是否先征求你的同意。"
+            "value" : "选择此智能体可以主动发送消息的位置，以及发送前是否需要先征求你的同意。"
           }
         },
         "zh-Hant" : {
@@ -107662,7 +107662,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "连接 Osaurus 可以监听和发帖的消息应用"
+            "value" : "连接可供 Osaurus 接收和发送消息的聊天应用"
           }
         },
         "zh-Hant" : {
@@ -145423,7 +145423,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每条发帖都会先等待你的批准。"
+            "value" : "每条消息发出前都会先等待你的批准。"
           }
         },
         "zh-Hant" : {
@@ -169384,7 +169384,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我了解此智能体可以不经询问在此发帖"
+            "value" : "我了解此智能体可无需询问直接在此发送消息"
           }
         },
         "zh-Hant" : {
@@ -173586,7 +173586,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在聊天中，发送任何内容前都会显示批准卡片。对于计划任务运行，发帖会在发件箱中等待你的批准。"
+            "value" : "在聊天中，发送任何内容前都会弹出审批卡片；对于定时运行，待发消息会留在发件箱中等待你批准。"
           }
         },
         "zh-Hant" : {
@@ -186508,7 +186508,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许智能体通过 Messages.app 向可写允许列表中的聊天发帖。需要“信息”自动化权限；“频道”中的全局发送开关也必须打开。"
+            "value" : "允许智能体通过“信息”应用向可写允许列表中的聊天发送消息。需要“信息”自动化权限，且“频道”中的全局“发送”开关必须开启。"
           }
         },
         "zh-Hant" : {
@@ -186580,7 +186580,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许智能体向已列入可写名单的 Discord 目标发帖。“频道”中的全局发送开关也必须开启。"
+            "value" : "允许智能体向可写允许列表中的 Discord 目标发送消息。“频道”中的全局“发送”开关也必须开启。"
           }
         },
         "zh-Hant" : {
@@ -186616,7 +186616,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许智能体向已列入可写名单的 Slack 频道发帖。“频道”中的全局发送开关也必须开启。"
+            "value" : "允许智能体向可写允许列表中的 Slack 频道发送消息。“频道”中的全局“发送”开关也必须开启。"
           }
         },
         "zh-Hant" : {
@@ -186652,7 +186652,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许智能体向已列入可写名单的 Telegram 聊天发帖。“频道”中的全局发送开关也必须开启。"
+            "value" : "允许智能体向可写允许列表中的 Telegram 聊天发送消息。“频道”中的全局“发送”开关也必须开启。"
           }
         },
         "zh-Hant" : {
@@ -187010,7 +187010,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "让智能体不经询问就发帖？"
+            "value" : "允许智能体不经询问直接发送消息？"
           }
         },
         "zh-Hant" : {
@@ -226347,7 +226347,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "还没有可发帖的位置。当某个自动化为机器人可发帖的房间运行此智能体时，这里会自动出现一个位置——智能体在发送前总会先询问。你也可以在下方添加特定位置。"
+            "value" : "暂无可发送消息的位置。当有自动化为机器人获准发送消息的房间运行此智能体时，该位置会自动出现在这里，且智能体发送前总会先询问你。你也可以在下方手动添加指定位置。"
           }
         },
         "zh-Hant" : {
@@ -250161,7 +250161,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "发布到特定线程，而不是房间本身。"
+            "value" : "发送到指定子区，而不是直接发到房间。"
           }
         },
         "zh-Hant" : {
@@ -250204,7 +250204,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "不允许发帖"
+            "value" : "不允许发送消息"
           }
         },
         "zh-Hant" : {
@@ -250238,7 +250238,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "发帖规则"
+            "value" : "发送规则"
           }
         },
         "zh-Hant" : {
@@ -250272,7 +250272,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在修复这些问题之前无法发帖。你现在仍可以保存。"
+            "value" : "修复这些问题后才能发送消息，你现在仍可以先保存。"
           }
         },
         "zh-Hant" : {
@@ -250444,7 +250444,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "智能体想要发送的帖子，以及已发出的内容"
+            "value" : "智能体待发送的消息，以及已经发出的消息"
           }
         },
         "zh-Hant" : {
@@ -250518,7 +250518,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "自行发帖"
+            "value" : "主动发送消息"
           }
         },
         "zh-Hant" : {
@@ -250620,7 +250620,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要你批准后才能发送的帖子会显示在这里。"
+            "value" : "需要你批准后才能发出的消息会显示在这里。"
           }
         },
         "zh-Hant" : {
@@ -250822,7 +250822,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的智能体想要发送的帖子。任何内容发出前，你都能看到确切的消息和目标，并且发送时会再次运行所有安全检查。"
+            "value" : "智能体准备发送的消息。任何内容发出前，你都能先看到确切内容与发送目标，且发出时会再次执行全部安全检查。"
           }
         },
         "zh-Hant" : {
@@ -250856,7 +250856,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "发帖：%@"
+            "value" : "发送：%@"
           }
         },
         "zh-Hant" : {
@@ -268324,7 +268324,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“读”让智能体查看聊天，“写”让它们在其中发帖，发送者允许列表标记处理谁的消息。手动 ID 请见“高级”设置。"
+            "value" : "“读取”允许智能体查看聊天，“写入”允许它们在其中发送消息，发送者允许列表决定处理谁的消息。手动 ID 请见“高级”设置。"
           }
         },
         "zh-Hant" : {
@@ -270490,7 +270490,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "接收已关闭——仅发送设置。智能体可以向可写聊天发帖，但不会看到或回复传入的 iMessage。"
+            "value" : "接收已关闭——当前为仅发送模式。智能体可以向可写聊天发送消息，但不会查看或回复收到的 iMessage。"
           }
         },
         "zh-Hant" : {
@@ -279999,7 +279999,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "工作流中的“回复”步骤会自行发帖；若已有步骤发帖，输出不会再次发送。失败的运行仍会告知。"
+            "value" : "工作流中的“回复”步骤会自行发送回复；只要已有步骤发送过，就不会再重复发送最终输出。运行失败时仍会发出通知。"
           }
         },
         "zh-Hant" : {
@@ -280039,7 +280039,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "回复线程"
+            "value" : "回复子区"
           }
         },
         "zh-Hant" : {
@@ -288972,7 +288972,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "设为“仅草稿”的房间会将帖子保存在这里而不发送。"
+            "value" : "设为“仅草稿”的房间会把待发消息保存在这里，不会直接发出。"
           }
         },
         "zh-Hant" : {
@@ -308547,7 +308547,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已发送、失败和已丢弃的帖子会显示在这里。"
+            "value" : "已发送、发送失败和已丢弃的消息会显示在这里。"
           }
         },
         "zh-Hant" : {
@@ -334236,7 +334236,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "告诉智能体何时适合在此发帖。"
+            "value" : "告诉智能体何时适合在此发送消息。"
           }
         },
         "zh-Hant" : {
@@ -337338,7 +337338,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "智能体无法再自行在此发帖。此房间等待中或草稿状态的帖子将无法再发送。"
+            "value" : "智能体已不能主动在此发送消息。该房间中待发送或草稿状态的消息也将无法发出。"
           }
         },
         "zh-Hant" : {
@@ -337380,7 +337380,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "智能体不能在此发帖。"
+            "value" : "智能体不能在此发送消息。"
           }
         },
         "zh-Hant" : {
@@ -337709,7 +337709,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "智能体直接发帖，但受“高级”中的频率限制约束。"
+            "value" : "智能体会直接发送消息，但仍受“高级”中的频率限制约束。"
           }
         },
         "zh-Hant" : {
@@ -337751,7 +337751,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "智能体不经询问直接发帖。"
+            "value" : "智能体无需询问即可直接发送消息。"
           }
         },
         "zh-Hant" : {
@@ -338460,7 +338460,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "机器人尚不允许在此房间发帖。请在频道设置中允许。"
+            "value" : "机器人尚未获准在此房间发送消息，请在频道设置中允许。"
           }
         },
         "zh-Hant" : {
@@ -344383,7 +344383,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "房间仍会列出，但智能体无法向其发帖。"
+            "value" : "该房间仍会保留在列表中，但智能体无法向其中发送消息。"
           }
         },
         "zh-Hant" : {
@@ -347188,7 +347188,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "工作流的“回复”步骤会在对话中发帖。“发布输出”还会在没有运行任何“回复”步骤时发送结果。"
+            "value" : "工作流的“回复”步骤会将消息发送到当前对话中；开启“发送输出”后，若未执行任何“回复”步骤，也会把最终结果发送出去。"
           }
         },
         "zh-Hant" : {
@@ -349589,7 +349589,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此频道不支持发布到线程。"
+            "value" : "此频道不支持在子区中发送消息。"
           }
         },
         "zh-Hant" : {
@@ -349637,7 +349637,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此频道当前为只读——其设置中已关闭发帖。"
+            "value" : "此频道当前为只读——其设置中已关闭发送消息。"
           }
         },
         "zh-Hant" : {
@@ -356026,7 +356026,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "线程"
+            "value" : "子区"
           }
         },
         "zh-Hant" : {
@@ -356108,7 +356108,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "线程 ID（可选）"
+            "value" : "子区 ID（可选）"
           }
         },
         "zh-Hant" : {
@@ -382143,7 +382143,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "当智能体想要发帖时"
+            "value" : "当智能体准备发送消息时"
           }
         },
         "zh-Hant" : {
@@ -382741,7 +382741,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "可发帖位置"
+            "value" : "可发送消息的位置"
           }
         },
         "zh-Hant" : {
@@ -382899,7 +382899,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "智能体发帖的位置。机器人必须获准在那里发帖。"
+            "value" : "智能体发送消息的位置，机器人必须获准在该位置发言。"
           }
         },
         "zh-Hant" : {
@@ -382967,7 +382967,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此智能体可以主动发帖的位置"
+            "value" : "此智能体可以主动发送消息的位置"
           }
         },
         "zh-Hant" : {
@@ -383096,7 +383096,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "哪些类型的智能体运行可以在此发帖。对传入消息的回复是独立的，不受影响。"
+            "value" : "允许哪些类型的智能体运行在此发送消息。对收到消息的回复单独处理，不受影响。"
           }
         },
         "zh-Hant" : {
@@ -392091,7 +392091,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的自定义将被移除。如果房间仍可写入且此智能体仍在那里回复，它会恢复为“自动”——智能体每次发帖前都会先询问。"
+            "value" : "你的自定义设置将被移除。如果该房间仍可写入且此智能体仍在其中回复，它将恢复为“自动”——每次发送消息前都会先询问你。"
           }
         },
         "zh-Hant" : {
