@@ -10179,7 +10179,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“关闭”（默认）会按原样发送加密轮次，因为只有安全飞地能读取它们。“宽松”会跳过审核，按原样发送姓名、电子邮件、电话号码、地址、日期和链接，但仍会遮盖机密信息、账号、预设规则和你的自定义规则。回退到常规路径的轮次始终经过完整过滤。"
+            "value" : "“关闭”（默认）会按原样发送加密对话，因为只有安全飞地能读取。“宽松”会跳过审核，按原样发送姓名、电子邮件、电话号码、地址、日期和链接，但仍会对机密信息、账号以及预设与自定义规则匹配的内容脱敏。回退到常规路径的对话始终经过完整过滤。"
           }
         },
         "zh-Hant" : {
@@ -10907,7 +10907,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隐私过滤器仍会遮盖机密信息和你的自定义规则；个人信息按原样发送。"
+            "value" : "隐私过滤器仍会对机密信息及你配置的规则匹配项脱敏；个人信息按原样发送。"
           }
         },
         "zh-Hant" : {
@@ -17404,7 +17404,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "个人信息按原样发送；机密信息和你的规则仍会被遮盖。"
+            "value" : "个人信息按原样发送；机密信息及你配置的规则匹配项仍会被脱敏。"
           }
         }
       }
@@ -17500,7 +17500,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“宽松”会跳过审核，按原样发送姓名、电子邮件、电话号码、地址、日期和链接。机密信息、账号、预设规则和你的自定义规则仍会被遮盖。回退到常规路径的轮次会经过完整过滤。"
+            "value" : "“宽松”会跳过审核，按原样发送姓名、电子邮件、电话号码、地址、日期和链接；机密信息、账号以及预设与自定义规则匹配的内容仍会被脱敏。回退到常规路径的对话会经过完整过滤。"
           }
         }
       }
@@ -18754,7 +18754,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "隐私过滤器无法遮盖此请求，因此未发送。请为此步骤选择本地模型，或更改“设置”→“隐私与安全”→“隐私过滤器”。"
+            "value" : "隐私过滤器无法对此请求脱敏，因此未发送。请为此步骤选择本地模型，或更改“设置 → 隐私与安全 → 隐私过滤器”。"
           }
         }
       }
@@ -21835,7 +21835,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "当 Osaurus 要求访问密钥时，osaurus 命令会先在这里请求你允许。批准后，它无需密钥即可调用此服务器。"
+            "value" : "当 Osaurus 要求访问密钥时，osaurus 命令会先在这里请求你允许。批准后，它无需密钥即可调用此服务端。"
           }
         },
         "zh-Hant" : {
@@ -33819,7 +33819,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ 不允许此操作。您的账户可能没有访问权限，或者需要重新登录。"
+            "value" : "%@ 不允许此操作。你的账户可能没有访问权限，或者需要重新登录。"
           }
         },
         "zh-Hant" : {
@@ -36825,7 +36825,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ 需要您重新登录。"
+            "value" : "%@ 需要你重新登录。"
           }
         },
         "zh-Hant" : {
@@ -37590,7 +37590,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ 表示您的账户不包含此功能，可能需要付费方案。"
+            "value" : "%@ 表示你的账户不包含此功能，可能需要付费方案。"
           }
         },
         "zh-Hant" : {
@@ -38596,7 +38596,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ 需要您在浏览器中完成操作"
+            "value" : "%@ 需要你在浏览器中完成操作"
           }
         },
         "zh-Hant" : {
@@ -40313,7 +40313,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%d 个代理"
+            "value" : "%d 个智能体"
           }
         },
         "zh-Hant" : {
@@ -40616,7 +40616,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%d 个共享代理"
+            "value" : "%d 个共享智能体"
           }
         },
         "zh-Hant" : {
@@ -40650,7 +40650,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%d 个共享代理，可直接从侧边栏开始聊天。"
+            "value" : "%d 个共享智能体，可直接从侧边栏开始聊天。"
           }
         },
         "zh-Hant" : {
@@ -43122,7 +43122,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld 个项目将被隐去"
+            "value" : "%lld 个项目将被脱敏"
           }
         },
         "zh-Hant" : {
@@ -45311,7 +45311,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld 处隐去"
+            "value" : "%lld 次脱敏"
           }
         },
         "zh-Hant" : {
@@ -48008,7 +48008,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在发送到云端之前，约 %d 项将被屏蔽。"
+            "value" : "发送到云端前，预计将脱敏约 %d 项。"
           }
         },
         "zh-Hant" : {
@@ -48180,7 +48180,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在发送到云端之前，约 1 项将被屏蔽。"
+            "value" : "发送到云端前，预计将脱敏约 1 项。"
           }
         },
         "zh-Hant" : {
@@ -50489,7 +50489,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 个共享代理"
+            "value" : "1 个共享智能体"
           }
         },
         "zh-Hant" : {
@@ -52409,7 +52409,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一个 Computer Use 步骤"
+            "value" : "一个电脑操控步骤"
           }
         },
         "zh-Hant" : {
@@ -54273,7 +54273,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此时截图会更有帮助，但本智能体使用的是云端模型。Osaurus 会在设备端先对敏感文本进行脱敏处理，再将打码后的图片发送出去。截图需要开启屏幕录制权限。"
+            "value" : "此时截图会更有帮助，但此智能体使用的是云端模型。Osaurus 会先在设备本地对敏感文本进行脱敏，再发送脱敏后的图片。截图需要屏幕录制权限。"
           }
         },
         "zh-Hant" : {
@@ -56096,7 +56096,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已授权的发送者可以在已开启 Apple 应用的代理上使用此 Mac 的 Apple 应用（日历、提醒事项、邮件等），包括这些代理启动的子代理。设为“询问”的工具会一直被拒绝，直到你在“工具”中将其设为“自动”；发送和删除始终需要你在应用中操作。"
+            "value" : "已授权的发送者可以在已开启 Apple 应用的智能体上使用此 Mac 的 Apple 应用（日历、提醒事项、邮件等），包括这些智能体启动的子智能体。设为“询问”的工具会一直被拒绝，直到你在“工具”中将其设为“自动”；发送和删除始终需要你在应用中操作。"
           }
         },
         "zh-Hant" : {
@@ -61401,7 +61401,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "添加你的 iPhone，随时随地与你的代理聊天。"
+            "value" : "添加你的 iPhone，随时随地与你的智能体聊天。"
           }
         },
         "zh-Hant" : {
@@ -62006,7 +62006,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "管理员可以邀请和移除成员，并管理共享代理。"
+            "value" : "管理员可以邀请和移除成员，并管理共享智能体。"
           }
         },
         "zh-Hant" : {
@@ -63293,7 +63293,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "代理显示名称长度为 1–120 个字符。"
+            "value" : "智能体显示名称长度为 1–120 个字符。"
           }
         },
         "zh-Hant" : {
@@ -63835,7 +63835,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "代理已与工作区共享。"
+            "value" : "智能体已与工作区共享。"
           }
         },
         "zh-Hant" : {
@@ -64478,7 +64478,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "代理只能发送这些文件夹内的文件。下载的媒体始终存放在默认媒体文件夹中，该文件夹始终被允许。"
+            "value" : "智能体只能发送这些文件夹内的文件。下载的媒体始终存放在默认媒体文件夹中，该文件夹始终被允许。"
           }
         },
         "zh-Hant" : {
@@ -64687,7 +64687,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "直接与你共享的代理（不属于任何工作区）"
+            "value" : "直接与你共享的智能体（不属于任何工作区）"
           }
         },
         "zh-Hant" : {
@@ -64890,7 +64890,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "队友共享的代理会显示在这里和你的聊天侧边栏中。"
+            "value" : "队友共享的智能体会显示在这里和你的聊天侧边栏中。"
           }
         },
         "zh-Hant" : {
@@ -67371,7 +67371,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许屏蔽敏感信息后的截图发送到云端模型"
+            "value" : "允许将脱敏后的截图发送到云端模型"
           }
         },
         "zh-Hant" : {
@@ -67407,7 +67407,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许屏蔽敏感信息后的截图发送到云端模型"
+            "value" : "允许将脱敏后的截图发送到云端模型"
           }
         },
         "zh-Hant" : {
@@ -70572,7 +70572,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一个代理"
+            "value" : "一个智能体"
           }
         },
         "zh-Hant" : {
@@ -72681,7 +72681,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许列表中的成员授权以其身份发布的任何 Slack 应用（例如 Zapier 或工作流）都将能够向此代理发送消息。其他机器人仍会被阻止。"
+            "value" : "允许列表中的成员授权以其身份发布的任何 Slack 应用（例如 Zapier 或工作流）都将能够向此智能体发送消息。其他机器人仍会被阻止。"
           }
         },
         "zh-Hant" : {
@@ -77097,7 +77097,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“先询问”会在发送前向您显示每条消息。"
+            "value" : "“先询问”会在发送前向你显示每条消息。"
           }
         },
         "zh-Hant" : {
@@ -77210,7 +77210,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "要求批准 Computer Use"
+            "value" : "要求批准电脑操控"
           }
         },
         "zh-Hant" : {
@@ -86074,7 +86074,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将其他 AI 应用中的对话导入 Osaurus，并可使用任意模型继续。请先导出您的聊天记录："
+            "value" : "将其他 AI 应用中的对话导入 Osaurus，并可使用任意模型继续。请先导出你的聊天记录："
           }
         },
         "zh-Hant" : {
@@ -104672,7 +104672,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Computer Use 可在任何应用中使用。"
+            "value" : "所有应用中均允许使用电脑操控。"
           }
         },
         "zh-Hant" : {
@@ -104742,7 +104742,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Computer Use 会在此应用中工作，直到完成或你按下“停止”。"
+            "value" : "电脑操控会在此应用中持续运行，直到完成或你点击“停止”。"
           }
         },
         "zh-Hant" : {
@@ -105632,7 +105632,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "配置内置代理：负责设置 Osaurus 并委派工作"
+            "value" : "配置内置智能体：负责设置 Osaurus 并委派工作"
           }
         },
         "zh-Hant" : {
@@ -108836,7 +108836,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已连接。代理已可开始对话。"
+            "value" : "已连接。智能体已可开始对话。"
           }
         },
         "zh-Hant" : {
@@ -110708,7 +110708,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "由另一位代理委派的任务的后续"
+            "value" : "由另一位智能体委派的任务的后续"
           }
         },
         "zh-Hant" : {
@@ -111213,7 +111213,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "工作流声明的 conversation_id。每一项对应自己的代理会话。"
+            "value" : "工作流声明的 conversation_id。每一项对应自己的智能体会话。"
           }
         },
         "zh-Hant" : {
@@ -114541,7 +114541,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法连接到共享代理。请检查网络连接后重试。"
+            "value" : "无法连接到共享智能体。请检查网络连接后重试。"
           }
         },
         "zh-Hant" : {
@@ -114689,7 +114689,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法解密来自代理主机的访问密钥。"
+            "value" : "无法解密来自智能体主机的访问密钥。"
           }
         },
         "zh-Hant" : {
@@ -116729,7 +116729,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "创建工作区，共享你的代理，并通过链接邀请队友。队友可在自己的 Osaurus 中与你的代理对话。"
+            "value" : "创建工作区，共享你的智能体，并通过链接邀请队友。队友可在自己的 Osaurus 中与你的智能体对话。"
           }
         },
         "zh-Hant" : {
@@ -117449,7 +117449,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在“代理”标签中创建一个，然后在这里共享。"
+            "value" : "在“智能体”标签页中创建一个，然后在这里共享。"
           }
         },
         "zh-Hant" : {
@@ -123609,7 +123609,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "把一个任务委派给我的某个代理。"
+            "value" : "把一个任务委派给我的某个智能体。"
           }
         },
         "zh-Hant" : {
@@ -132120,7 +132120,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "下载允许列表聊天中的传入媒体（图片、视频、音频、文档）供代理使用，并允许代理从下方允许的文件夹发送文件。"
+            "value" : "下载允许列表聊天中的传入媒体（图片、视频、音频、文档）供智能体使用，并允许智能体从下方允许的文件夹发送文件。"
           }
         },
         "zh-Hant" : {
@@ -149124,7 +149124,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "请先在服务器设置中将服务器暴露到网络。"
+            "value" : "请先在“服务端”设置中将服务端暴露到网络。"
           }
         },
         "zh-Hant" : {
@@ -163714,7 +163714,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将任务交给队友的代理"
+            "value" : "将任务交给队友的智能体"
           }
         },
         "zh-Hant" : {
@@ -163754,7 +163754,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将任务交给另一个代理"
+            "value" : "将任务交给另一个智能体"
           }
         },
         "zh-Hant" : {
@@ -180533,7 +180533,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "通过链接邀请队友并共享一个代理即可开始。"
+            "value" : "通过链接邀请队友并共享一个智能体即可开始。"
           }
         },
         "zh-Hant" : {
@@ -180720,7 +180720,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "邀请团队并共享代理。队友可在自己的 Osaurus 中与共享代理对话。"
+            "value" : "邀请团队并共享智能体。队友可在自己的 Osaurus 中与共享智能体对话。"
           }
         },
         "zh-Hant" : {
@@ -180995,7 +180995,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "签发仅限该代理的 osk-v1 密钥，以便远程 n8n 以端到端加密方式调用此代理。"
+            "value" : "签发仅限该智能体的 osk-v1 密钥，以便远程 n8n 以端到端加密方式调用此智能体。"
           }
         },
         "zh-Hant" : {
@@ -182345,7 +182345,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "加入或创建一个工作区，然后在其“共享代理”标签中共享此代理。"
+            "value" : "加入或创建一个工作区，然后在其“共享智能体”标签页中共享此智能体。"
           }
         },
         "zh-Hant" : {
@@ -186544,7 +186544,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许代理通过已关联账号向写入允许列表中的聊天发送消息。“频道”中的全局发送开关也必须开启。"
+            "value" : "允许智能体通过已关联账号向写入允许列表中的聊天发送消息。“频道”中的全局发送开关也必须开启。"
           }
         },
         "zh-Hant" : {
@@ -191221,7 +191221,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在加载共享代理…"
+            "value" : "正在加载共享智能体…"
           }
         },
         "zh-Hant" : {
@@ -198507,7 +198507,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "会议转录和摘要"
+            "value" : "会议转写与摘要"
           }
         },
         "zh-Hant" : {
@@ -200988,7 +200988,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "来自您自己账户的消息会被忽略（见“高级”设置中的“忽略自己的消息”）。"
+            "value" : "来自你自己账户的消息会被忽略（见“高级”设置中的“忽略自己的消息”）。"
           }
         },
         "zh-Hant" : {
@@ -206673,7 +206673,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "n8n 调用这台 Mac 的局域网地址。服务器必须暴露到网络。"
+            "value" : "n8n 调用这台 Mac 的局域网地址。服务端必须暴露到网络。"
           }
         },
         "zh-Hant" : {
@@ -209698,7 +209698,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "切勿在此输入密码、API 密钥或银行卡号。您的回答会发送给 %@。"
+            "value" : "切勿在此输入密码、API 密钥或银行卡号。你的回答会发送给 %@。"
           }
         },
         "zh-Hant" : {
@@ -212695,7 +212695,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "尚无可共享的代理"
+            "value" : "尚无可共享的智能体"
           }
         },
         "zh-Hant" : {
@@ -220314,7 +220314,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "尚无共享代理 — 队友共享后会显示在这里。"
+            "value" : "尚无共享智能体 — 队友共享后会显示在这里。"
           }
         },
         "zh-Hant" : {
@@ -220383,7 +220383,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "尚无共享代理。共享一个，让队友可以与它聊天。"
+            "value" : "尚无共享智能体。共享一个，让队友可以与它聊天。"
           }
         },
         "zh-Hant" : {
@@ -226949,7 +226949,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "关闭（推荐）：发送前遮蔽所有屏幕文本。开启：发送截图，其中仅检测到的敏感文本（姓名、邮箱、数字、密钥）被遮蔽 — 其余文本对模型保持可读。"
+            "value" : "关闭（推荐）：发送前对所有屏幕文本脱敏。开启：仅对检测到的敏感文本（姓名、邮箱、数字、密钥）脱敏，其余文本仍对模型可读。"
           }
         },
         "zh-Hant" : {
@@ -229853,7 +229853,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 个共享代理，可直接从侧边栏开始聊天。"
+            "value" : "1 个共享智能体，可直接从侧边栏开始聊天。"
           }
         },
         "zh-Hant" : {
@@ -230889,7 +230889,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "只能访问此代理沙盒设置中的网站。"
+            "value" : "只能访问此智能体沙盒设置中的网站。"
           }
         },
         "zh-Hant" : {
@@ -231867,7 +231867,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "打开代理"
+            "value" : "打开智能体"
           }
         },
         "zh-Hant" : {
@@ -233182,7 +233182,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "打开 Messages.app 并使用您的 Apple 账户登录。"
+            "value" : "打开 Messages.app 并使用你的 Apple 账户登录。"
           }
         },
         "zh-Hant" : {
@@ -236131,7 +236131,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "可选。显示在代理选择器和聊天标题中。留空则保留“Osaurus”。"
+            "value" : "可选。显示在智能体选择器和聊天标题中。留空则保留“Osaurus”。"
           }
         },
         "zh-Hant" : {
@@ -237019,7 +237019,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Osaurus 无法自动验证这一点——请确保这台 Mac 上的 Messages.app 已使用您的 Apple 账户登录。"
+            "value" : "Osaurus 无法自动验证这一点——请确保这台 Mac 上的 Messages.app 已使用你的 Apple 账户登录。"
           }
         },
         "zh-Hant" : {
@@ -238823,7 +238823,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Osaurus Router 已关闭 — 无法访问共享代理。"
+            "value" : "Osaurus Router 已关闭 — 无法访问共享智能体。"
           }
         },
         "zh-Hant" : {
@@ -239554,7 +239554,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Osaurus 将使用存储在 macOS Keychain 中的密钥，用 SQLCipher 重新加密你的数据库和附件。如果该密钥丢失（例如清除 Keychain、重新签名应用程序或在不使用 iCloud Keychain 的情况下迁移 Mac），则加密数据将无法恢复。如果你依赖这些数据，请保留明文备份。"
+            "value" : "Osaurus 将使用存储在 macOS 钥匙串中的密钥，以 SQLCipher 重新加密你的数据库和附件。如果该密钥丢失（例如清除钥匙串、重新签名应用或在未启用 iCloud 钥匙串的情况下迁移 Mac），加密数据将无法恢复。如果你依赖这些数据，请保留明文备份。"
           }
         },
         "zh-Hant" : {
@@ -243137,7 +243137,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "粘贴示例文本，预览 Osaurus 根据当前规则会隐去哪些内容——一切都是在信息到达提供商之前进行。"
+            "value" : "粘贴示例文本，预览在内容发送给提供商前，Osaurus 会按当前规则脱敏哪些内容。"
           }
         },
         "zh-Hant" : {
@@ -245646,7 +245646,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "感知功能默认在本机运行。如果智能体使用云端模型，你可以允许其发送截图以处理屏幕文字不足的极少数情况——但前提是敏感文字已在本地完成屏蔽。"
+            "value" : "感知功能默认在本机运行。如果智能体使用云端模型，你可以允许它在屏幕文字不足的极少数情况下发送截图——但前提是敏感文字已先在本地完成脱敏。"
           }
         },
         "zh-Hant" : {
@@ -264448,7 +264448,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在连接中心打开“允许代理发送消息”之前，推送会失败。轮询仍会返回回复。"
+            "value" : "在连接中心打开“允许智能体发送消息”之前，推送会失败。轮询仍会返回回复。"
           }
         },
         "zh-Hant" : {
@@ -270526,7 +270526,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "接收已关闭 — 仅发送配置。代理可以向可写聊天发送消息，但不会看到或回复传入的 WhatsApp 消息。"
+            "value" : "接收已关闭 — 仅发送配置。智能体可以向可写聊天发送消息，但不会看到或回复传入的 WhatsApp 消息。"
           }
         },
         "zh-Hant" : {
@@ -270672,7 +270672,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在您添加至少一个已授权发送者之前，接收将保持关闭。"
+            "value" : "在你添加至少一个已授权发送者之前，接收将保持关闭。"
           }
         },
         "zh-Hant" : {
@@ -272091,7 +272091,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "遮盖个人信息"
+            "value" : "对个人信息脱敏"
           }
         },
         "zh-Hant" : {
@@ -272242,7 +272242,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "已隐去个人信息"
+            "value" : "已对个人信息脱敏"
           }
         },
         "zh-Hant" : {
@@ -272282,7 +272282,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "正在隐去个人信息"
+            "value" : "正在对个人信息脱敏"
           }
         },
         "zh-Hant" : {
@@ -272355,7 +272355,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隐去从起始标记到结束标记的全部内容，包含首尾标记本身。"
+            "value" : "对从起始标记到结束标记的全部内容（含首尾标记）进行脱敏。"
           }
         },
         "zh-Hant" : {
@@ -276814,7 +276814,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "移除共享代理？"
+            "value" : "移除共享智能体？"
           }
         },
         "zh-Hant" : {
@@ -277006,7 +277006,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "移除此远程代理？"
+            "value" : "移除此远程智能体？"
           }
         },
         "zh-Hant" : {
@@ -277462,7 +277462,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "为所有人移除该工作区，并撤销共享代理和邀请。"
+            "value" : "为所有人移除该工作区，并撤销共享智能体和邀请。"
           }
         },
         "zh-Hant" : {
@@ -279522,7 +279522,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "经您批准后回复"
+            "value" : "经你批准后回复"
           }
         },
         "zh-Hant" : {
@@ -308855,7 +308855,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "服务器已暴露到网络。配对码 URL：http://%@:%lld"
+            "value" : "服务端已暴露到网络。配对码 URL：http://%@:%lld"
           }
         },
         "zh-Hant" : {
@@ -309152,7 +309152,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "服务器设置"
+            "value" : "服务端设置"
           }
         },
         "zh-Hant" : {
@@ -311292,7 +311292,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "共享代理"
+            "value" : "共享智能体"
           }
         },
         "zh-Hant" : {
@@ -311438,7 +311438,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "共享代理…"
+            "value" : "共享智能体…"
           }
         },
         "zh-Hant" : {
@@ -312225,7 +312225,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "共享代理"
+            "value" : "共享智能体"
           }
         },
         "zh-Hant" : {
@@ -312265,7 +312265,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "共享代理"
+            "value" : "共享智能体"
           }
         },
         "zh-Hant" : {
@@ -312299,7 +312299,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "共享代理无法使用此 Mac 上的文件夹。"
+            "value" : "共享智能体无法使用此 Mac 上的文件夹。"
           }
         },
         "zh-Hant" : {
@@ -312623,7 +312623,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "由你的身份从另一台设备共享。通过中继访问，与队友的代理相同。"
+            "value" : "由你的身份从另一台设备共享。通过中继访问，与队友的智能体相同。"
           }
         },
         "zh-Hant" : {
@@ -316651,7 +316651,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "登录你的开发者帐户"
+            "value" : "登录你的开发者账户"
           }
         },
         "zh-Hant" : {
@@ -318148,7 +318148,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已使用 Grok 登录。令牌存储在 Keychain 中。"
+            "value" : "已使用 Grok 登录，令牌存储在钥匙串中。"
           }
         },
         "zh-Hant" : {
@@ -319596,7 +319596,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "跳过由已关联账号本身发送的消息（包括你的手机和其他已关联设备）。关闭此选项即可通过给自己发消息、用单个号码测试完整流程 — 发送者仍必须在授权列表中，且如果代理回复自己，自动回复可能会形成循环。"
+            "value" : "跳过由已关联账号本身发送的消息（包括你的手机和其他已关联设备）。关闭此选项即可通过给自己发消息、用单个号码测试完整流程 — 发送者仍必须在授权列表中，且如果智能体回复自己，自动回复可能会形成循环。"
           }
         },
         "zh-Hant" : {
@@ -330498,7 +330498,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已停用：所有者的订阅已结束。成员、代理和历史记录均已保留；只有所有者可以重新激活。"
+            "value" : "已停用：所有者的订阅已结束。成员、智能体和历史记录均已保留；只有所有者可以重新激活。"
           }
         },
         "zh-Hant" : {
@@ -330532,7 +330532,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已停用：你对此工作区的订阅已结束。在你重新激活之前，成员、代理和历史记录均会保留。"
+            "value" : "已停用：你对此工作区的订阅已结束。在你重新激活之前，成员、智能体和历史记录均会保留。"
           }
         },
         "zh-Hant" : {
@@ -332686,7 +332686,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "由另一位代理委派的任务"
+            "value" : "由另一位智能体委派的任务"
           }
         },
         "zh-Hant" : {
@@ -333200,7 +333200,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "队友的访问、在你共享代理上的运行以及你自己的工作区操作都会记录在这里。"
+            "value" : "队友的访问、在你共享智能体上的运行以及你自己的工作区操作都会记录在这里。"
           }
         },
         "zh-Hant" : {
@@ -333486,7 +333486,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "工作区中的队友可以在此代理在这台 Mac 上运行时与它聊天。"
+            "value" : "工作区中的队友可以在此智能体在这台 Mac 上运行时与它聊天。"
           }
         },
         "zh-Hant" : {
@@ -337529,7 +337529,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "代理正在等待你的批准。"
+            "value" : "智能体正在等待你的批准。"
           }
         },
         "zh-Hant" : {
@@ -337670,7 +337670,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "代理所有权证明被拒绝。请检查系统时间后重试。"
+            "value" : "智能体所有权证明被拒绝。请检查系统时间后重试。"
           }
         },
         "zh-Hant" : {
@@ -338114,7 +338114,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "代理主机未返回访问密钥。"
+            "value" : "智能体主机未返回访问密钥。"
           }
         },
         "zh-Hant" : {
@@ -338182,7 +338182,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "代理主机返回了意外响应。"
+            "value" : "智能体主机返回了意外响应。"
           }
         },
         "zh-Hant" : {
@@ -338494,7 +338494,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已绑定的代理"
+            "value" : "已绑定的智能体"
           }
         },
         "zh-Hant" : {
@@ -339381,7 +339381,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "连接超时。代理所在主机可能处于睡眠或离线状态。"
+            "value" : "连接超时。智能体所在主机可能处于睡眠或离线状态。"
           }
         },
         "zh-Hant" : {
@@ -342752,7 +342752,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "编排器负责配置 Osaurus 并将工作委派给你的代理。它不使用沙盒或工作文件夹。点击可打开其设置。"
+            "value" : "编排器负责配置 Osaurus 并将工作委派给你的智能体。它不使用沙盒或工作文件夹。点击可打开其设置。"
           }
         },
         "zh-Hant" : {
@@ -343925,7 +343925,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "远程代理"
+            "value" : "远程智能体"
           }
         },
         "zh-Hant" : {
@@ -345236,7 +345236,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "服务器尚未暴露到网络。请在服务器设置中开启“暴露到网络”，然后返回。"
+            "value" : "服务端尚未暴露到网络。请在“服务端”设置中开启“暴露到网络”，然后返回。"
           }
         },
         "zh-Hant" : {
@@ -345536,7 +345536,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "共享代理的地址无效。"
+            "value" : "共享智能体的地址无效。"
           }
         },
         "zh-Hant" : {
@@ -346700,7 +346700,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用户拒绝让 Computer Use 接管 %@。"
+            "value" : "用户拒绝让电脑操控接管 %@。"
           }
         },
         "zh-Hant" : {
@@ -348837,7 +348837,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此代理已与该工作区共享。"
+            "value" : "此智能体已与该工作区共享。"
           }
         },
         "zh-Hant" : {
@@ -350101,7 +350101,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "赠送期已结束。在你重新激活之前，成员、代理和历史记录均会保留。"
+            "value" : "赠送期已结束。在你重新激活之前，成员、智能体和历史记录均会保留。"
           }
         },
         "zh-Hant" : {
@@ -351028,7 +351028,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "此 Mac 没有用于接收 Webhook 的代理地址。请打开代理中继，然后重试。"
+            "value" : "此 Mac 没有用于接收 Webhook 的智能体地址。请打开智能体中继，然后重试。"
           }
         },
         "zh-Hant" : {
@@ -353190,7 +353190,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这将为所有成员移除该工作区，并撤销所有共享代理和待处理的邀请。"
+            "value" : "这将为所有成员移除该工作区，并撤销所有共享智能体和待处理的邀请。"
           }
         },
         "zh-Hant" : {
@@ -355448,7 +355448,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此工作区已达到 %d 个共享代理的上限。"
+            "value" : "此工作区已达到 %d 个共享智能体的上限。"
           }
         },
         "zh-Hant" : {
@@ -355482,7 +355482,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "该工作区已达到共享代理数量上限。"
+            "value" : "该工作区已达到共享智能体数量上限。"
           }
         },
         "zh-Hant" : {
@@ -355802,7 +355802,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "该工作区的套餐未激活，共享代理不可用。"
+            "value" : "该工作区的套餐未激活，共享智能体不可用。"
           }
         },
         "zh-Hant" : {
@@ -360276,7 +360276,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每次模型调用生成的词元总数，包括推理和最终回答。推理可能用完全部限额；此设置不预留回答词元，也不设置单独的思考预算。"
+            "value" : "每次模型调用生成的 Token 总数，包括推理与最终回答。推理可能用完全部限额；此设置不会为回答预留 Token，也不单独设置思考预算。"
           }
         },
         "zh-Hant" : {
@@ -364857,7 +364857,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "共享代理不限"
+            "value" : "共享智能体不限"
           }
         },
         "zh-Hant" : {
@@ -366780,7 +366780,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最多 %d 个共享代理"
+            "value" : "最多 %d 个共享智能体"
           }
         },
         "zh-Hant" : {
@@ -373777,7 +373777,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "查看者可以使用工作区的共享代理，但不能共享自己的代理。"
+            "value" : "查看者可以使用工作区的共享智能体，但不能共享自己的智能体。"
           }
         },
         "zh-Hant" : {
@@ -380231,7 +380231,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这个代理擅长什么"
+            "value" : "这个智能体擅长什么"
           }
         },
         "zh-Hant" : {
@@ -382482,7 +382482,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "当你使用 Osaurus 路由器模型时，每个请求都会连同其成本和令牌数显示在这里。如果这台 Mac 发出过请求，你可以跳转到聊天或洞察。"
+            "value" : "当你使用 Osaurus Router 模型时，每个请求都会连同费用和 Token 数显示在这里。如果这台 Mac 发出过请求，你可以跳转到对应聊天或洞察。"
           }
         },
         "zh-Hant" : {
@@ -385161,7 +385161,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "工作流步骤不能调用 Osaurus 自身的服务器（端口 %lld）。"
+            "value" : "工作流步骤不能调用 Osaurus 自身的服务端（端口 %lld）。"
           }
         },
         "zh-Hant" : {
@@ -389016,7 +389016,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您已将成员角色更改为 %@"
+            "value" : "你已将成员角色更改为 %@"
           }
         },
         "zh-Hant" : {
@@ -389084,7 +389084,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您已创建一个 %@ 邀请链接"
+            "value" : "你已创建一个 %@ 邀请链接"
           }
         },
         "zh-Hant" : {
@@ -389124,7 +389124,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您创建了此工作区"
+            "value" : "你创建了此工作区"
           }
         },
         "zh-Hant" : {
@@ -389193,7 +389193,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您删除了此工作区"
+            "value" : "你删除了此工作区"
           }
         },
         "zh-Hant" : {
@@ -389398,7 +389398,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您加入了此工作区"
+            "value" : "你加入了此工作区"
           }
         },
         "zh-Hant" : {
@@ -389438,7 +389438,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您离开了此工作区"
+            "value" : "你离开了此工作区"
           }
         },
         "zh-Hant" : {
@@ -389518,7 +389518,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您移除了 %@"
+            "value" : "你移除了 %@"
           }
         },
         "zh-Hant" : {
@@ -389552,7 +389552,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您已将工作区重命名为“%@”"
+            "value" : "你已将工作区重命名为“%@”"
           }
         },
         "zh-Hant" : {
@@ -389592,7 +389592,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您撤销了一个邀请链接"
+            "value" : "你撤销了一个邀请链接"
           }
         },
         "zh-Hant" : {
@@ -389626,7 +389626,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您已将 %@ 分享到工作区"
+            "value" : "你已将 %@ 分享到工作区"
           }
         },
         "zh-Hant" : {
@@ -389700,7 +389700,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您停止了队友在 %@ 上的运行"
+            "value" : "你停止了队友在 %@ 上的运行"
           }
         },
         "zh-Hant" : {
@@ -389839,7 +389839,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "您已取消分享 %@"
+            "value" : "你已取消分享 %@"
           }
         },
         "zh-Hant" : {
@@ -390173,7 +390173,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你将失去对共享代理的访问权限；你共享的代理会被撤销。"
+            "value" : "你将失去对共享智能体的访问权限；你共享的智能体会被撤销。"
           }
         },
         "zh-Hant" : {
@@ -390285,7 +390285,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你将立即看到该工作区的共享代理。"
+            "value" : "你将立即看到该工作区的共享智能体。"
           }
         },
         "zh-Hant" : {
@@ -390932,7 +390932,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的代理 — 中继连接中"
+            "value" : "你的智能体 — 中继连接中"
           }
         },
         "zh-Hant" : {
@@ -390966,7 +390966,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的代理 — 中继已关闭，队友无法访问"
+            "value" : "你的智能体 — 中继已关闭，队友无法访问"
           }
         },
         "zh-Hant" : {
@@ -391035,7 +391035,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的代理 — 在这台 Mac 上运行，团队成员可访问"
+            "value" : "你的智能体 — 在这台 Mac 上运行，团队成员可访问"
           }
         },
         "zh-Hant" : {
@@ -391069,7 +391069,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "你的代理 — 从你的另一台设备共享"
+            "value" : "你的智能体 — 从你的另一台设备共享"
           }
         },
         "zh-Hant" : {
@@ -391103,7 +391103,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "你的代理 — 从你的另一台设备与 %@ 共享"
+            "value" : "你的智能体 — 从你的另一台设备与 %@ 共享"
           }
         },
         "zh-Hant" : {
@@ -391137,7 +391137,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的代理 — 已与 %@ 共享，在这台 Mac 上运行"
+            "value" : "你的智能体 — 已与 %@ 共享，在这台 Mac 上运行"
           }
         },
         "zh-Hant" : {
@@ -391211,7 +391211,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "你的代理 · 其他设备"
+            "value" : "你的智能体 · 其他设备"
           }
         },
         "zh-Hant" : {
@@ -391285,7 +391285,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "你在另一台设备上的代理"
+            "value" : "你在另一台设备上的智能体"
           }
         },
         "zh-Hant" : {
@@ -391319,7 +391319,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "你在另一台设备上的代理 · %@"
+            "value" : "你在另一台设备上的智能体 · %@"
           }
         },
         "zh-Hant" : {
@@ -391981,7 +391981,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "您的上下文上限"
+            "value" : "你的上下文上限"
           }
         },
         "zh-Hant" : {
@@ -393443,7 +393443,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "您的 Osaurus ID 是永久且公开的。之后无法更改或释放，请确认这就是您想要的用户名。"
+            "value" : "你的 Osaurus ID 是永久且公开的。之后无法更改或释放，请确认这就是你想要的用户名。"
           }
         },
         "zh-Hant" : {
@@ -393715,7 +393715,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "经您同意访问您自己的健康记录"
+            "value" : "经你同意访问你自己的健康记录"
           }
         },
         "zh-Hant" : {
