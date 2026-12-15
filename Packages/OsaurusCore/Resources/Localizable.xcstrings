@@ -4656,7 +4656,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "外部记忆提供方"
+            "value" : "外部记忆提供商"
           }
         },
         "zh-Hant" : {
@@ -5122,7 +5122,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "记忆提供方必须在这台 Mac 上运行：“%@”不是本地 stdio 服务器或回环地址。"
+            "value" : "记忆提供商必须在这台 Mac 上运行：“%@”不是本地 stdio 服务器或回环地址。"
           }
         },
         "zh-Hant" : {
@@ -5962,7 +5962,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将对话保存到提供方"
+            "value" : "将对话保存到提供商"
           }
         },
         "zh-Hant" : {
@@ -6308,7 +6308,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "记忆提供方未在 %d 毫秒内响应。"
+            "value" : "记忆提供商未在 %d 毫秒内响应。"
           }
         },
         "zh-Hant" : {
@@ -6376,7 +6376,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此记忆提供方不支持%@。"
+            "value" : "此记忆提供商不支持 %@。"
           }
         },
         "zh-Hant" : {
@@ -12752,7 +12752,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用外部记忆提供方"
+            "value" : "使用外部记忆提供商"
           }
         },
         "zh-Hant" : {
@@ -22669,7 +22669,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Osaurus 会保留它在这台 Mac 上创建、恢复或读取的每个身份的副本。在此版本之前被替换、或从未在这里使用过的身份，只能通过恢复助记词找回。"
+            "value" : "Osaurus 会保留它在这台 Mac 上创建、恢复或读取的每个身份的副本。在此版本之前被替换、或从未在这里使用过的身份，只能通过恢复短语找回。"
           }
         },
         "zh-Hant" : {
@@ -23881,7 +23881,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这台 Mac 上的副本将被删除。没有其恢复助记词，你将无法切换回该身份。"
+            "value" : "这台 Mac 上的副本将被删除。没有对应的恢复短语，你将无法切换回该身份。"
           }
         },
         "zh-Hant" : {
@@ -35462,7 +35462,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ 不是服务商模型。"
+            "value" : "%@ 不是提供商模型。"
           }
         },
         "zh-Hant" : {
@@ -37543,7 +37543,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ 在服务商处运行，不接受 %2$@；这些值未发送。"
+            "value" : "%1$@ 在提供商处运行，不接受 %2$@；这些值未发送。"
           }
         },
         "zh-Hant" : {
@@ -55624,7 +55624,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "某个工作流步骤要在已连接的服务商上运行一个收费的 %@ 任务。"
+            "value" : "某个工作流步骤要在已连接的提供商上运行一个收费的 %@ 任务。"
           }
         },
         "zh-Hant" : {
@@ -61585,7 +61585,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已将提供方添加到 %1$@ 并写入 %2$@。运行 `%3$@`。"
+            "value" : "已将提供商添加到 %1$@ 并写入 %2$@。运行 `%3$@`。"
           }
         },
         "zh-Hant" : {
@@ -84144,7 +84144,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "收费服务商"
+            "value" : "收费提供商"
           }
         },
         "zh-Hant" : {
@@ -92939,7 +92939,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "通道密钥"
+            "value" : "频道密钥"
           }
         },
         "zh-Hant" : {
@@ -99150,7 +99150,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择你的服务商"
+            "value" : "选择你的提供商"
           }
         },
         "zh-Hant" : {
@@ -107628,7 +107628,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "连接你已在使用的 AI 服务商。你的密钥保存在这台 Mac 上。"
+            "value" : "连接你已在使用的 AI 提供商。你的密钥保存在这台 Mac 上。"
           }
         },
         "zh-Hant" : {
@@ -112385,7 +112385,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "复制助记词"
+            "value" : "复制恢复短语"
           }
         },
         "zh-Hant" : {
@@ -115060,7 +115060,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法加载你的助记词"
+            "value" : "无法加载你的恢复短语"
           }
         },
         "zh-Hant" : {
@@ -130577,7 +130577,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "立即提炼已缓冲的对话，必要时加载核心模型"
+            "value" : "立即蒸馏已缓冲的对话，必要时加载核心模型"
           }
         },
         "zh-Hant" : {
@@ -136438,7 +136438,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "编辑图像"
+            "value" : "编辑图片"
           }
         },
         "zh-Hant" : {
@@ -143245,7 +143245,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "输入助记词以阅读你的聊天"
+            "value" : "输入恢复短语以读取你的聊天"
           }
         },
         "zh-Hant" : {
@@ -147393,7 +147393,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ 过期"
+            "value" : "将于 %@ 过期"
           }
         },
         "zh-Hant" : {
@@ -149972,7 +149972,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "当事实积累了足够的显著度后，会从会话提炼中提升为正式事实。继续聊天，它们就会显示在此处。"
+            "value" : "当事实积累了足够的显著度后，会从会话蒸馏中提升为正式事实。继续聊天，它们就会显示在此处。"
           }
         },
         "zh-Hant" : {
@@ -151847,7 +151847,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "文件历史"
+            "value" : "文件历史记录"
           }
         },
         "zh-Hant" : {
@@ -164299,7 +164299,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "标头名称"
+            "value" : "请求头名称"
           }
         },
         "zh-Hant" : {
@@ -170471,7 +170471,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "图像 %@ 在这台 Mac 上运行，而不是在服务商上。"
+            "value" : "图像 %@ 在这台 Mac 上运行，而不是在提供商上。"
           }
         },
         "zh-Hant" : {
@@ -170653,7 +170653,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "图像生成"
+            "value" : "图片生成"
           }
         },
         "zh-Hant" : {
@@ -179988,7 +179988,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无效的 Workspaces 链接"
+            "value" : "无效的工作区链接"
           }
         },
         "zh-Hant" : {
@@ -191800,7 +191800,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "本地模型，否则使用服务商"
+            "value" : "本地模型，否则使用提供商"
           }
         },
         "zh-Hant" : {
@@ -208865,7 +208865,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "负面提示词"
+            "value" : "反向提示词"
           }
         },
         "zh-Hant" : {
@@ -215368,7 +215368,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "尚无身份。与 Osaurus 聊天，记忆系统会根据会话提炼构建你的身份。"
+            "value" : "尚无身份。与 Osaurus 聊天，记忆系统会根据会话蒸馏构建你的身份。"
           }
         },
         "zh-Hant" : {
@@ -218765,7 +218765,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "还没有处理日志条目。如果你一直在聊天，说明提炼流水线从未到达模型。"
+            "value" : "还没有处理日志条目。如果你一直在聊天，说明蒸馏流水线从未到达模型。"
           }
         },
         "zh-Hant" : {
@@ -218999,7 +218999,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "未连接远程图像模型。请在“模型默认值 → 图像与视频”中连接服务商。"
+            "value" : "未连接远程图像模型。请在“模型默认值 → 图像与视频”中连接提供商。"
           }
         },
         "zh-Hant" : {
@@ -221728,7 +221728,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "未安装或连接视频模型。请在“本地模型 → 图像”中下载 Wan 2.1 模型包，或在“模型默认值 → 图像与视频”中选择服务商模型。"
+            "value" : "未安装或连接视频模型。请在“本地模型 → 图像”中下载 Wan 2.1 模型包，或在“模型默认值 → 图像与视频”中选择提供商模型。"
           }
         },
         "zh-Hant" : {
@@ -227574,7 +227574,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "旧配对"
+            "value" : "旧版配对"
           }
         },
         "zh-Hant" : {
@@ -228357,7 +228357,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在此 Mac 上"
+            "value" : "在这台 Mac 上"
           }
         },
         "zh-Hant" : {
@@ -238857,7 +238857,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Osaurus 路由器已关闭。"
+            "value" : "Osaurus 路由已关闭。"
           }
         },
         "zh-Hant" : {
@@ -243215,7 +243215,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "粘贴你在初始设置时保存的 24 个词恢复助记词。我们将恢复原始主密钥，你现有的智能体和访问密钥将重新开始工作。"
+            "value" : "粘贴你在初始设置时保存的 24 词恢复短语。我们将恢复原始主密钥，你现有的智能体和访问密钥也会重新生效。"
           }
         },
         "zh-Hant" : {
@@ -245103,7 +245103,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "待处理的提炼已完成"
+            "value" : "待处理的蒸馏已完成"
           }
         },
         "zh-Hant" : {
@@ -251034,7 +251034,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "优先使用这台 Mac 上的模型；未安装时使用已连接的服务商。"
+            "value" : "优先使用这台 Mac 上的模型；未安装时使用已连接的提供商。"
           }
         },
         "zh-Hant" : {
@@ -263508,7 +263508,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "服务商收取了 %@。"
+            "value" : "提供商收取了 %@。"
           }
         },
         "zh-Hant" : {
@@ -263660,7 +263660,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "提供方设置"
+            "value" : "提供商设置"
           }
         },
         "zh-Hant" : {
@@ -265455,7 +265455,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已在服务商处排队"
+            "value" : "已在提供商处排队"
           }
         },
         "zh-Hant" : {
@@ -271915,7 +271915,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "通过助记词恢复"
+            "value" : "通过恢复短语恢复"
           }
         },
         "zh-Hant" : {
@@ -272017,7 +272017,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "助记词"
+            "value" : "恢复短语"
           }
         },
         "zh-Hant" : {
@@ -284221,7 +284221,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "回复指标"
+            "value" : "响应指标"
           }
         },
         "zh-Hant" : {
@@ -291831,7 +291831,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "让 OpenAI 的 Codex CLI 使用你的本地模型。Osaurus 会将自己注册为 Codex 模型提供方并添加一个 `osaurus` 配置档；你的 Codex 配置中的其他内容不会被更改。"
+            "value" : "让 OpenAI 的 Codex CLI 使用你的本地模型。Osaurus 会将自己注册为 Codex 模型提供商并添加一个 `osaurus` 配置；你的 Codex 配置中的其他内容不会被更改。"
           }
         },
         "zh-Hant" : {
@@ -297746,7 +297746,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保存恢复助记词"
+            "value" : "保存恢复短语"
           }
         },
         "zh-Hant" : {
@@ -301283,7 +301283,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在任何内容发送给云服务商之前清除个人数据。"
+            "value" : "在任何内容发送给云端提供商之前清除个人数据。"
           }
         },
         "zh-Hant" : {
@@ -308256,7 +308256,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将提示词（以及任何源图像）发送给已连接的服务商，服务商按任务收费。"
+            "value" : "将提示词（以及任何源图像）发送给已连接的提供商，提供商按任务收费。"
           }
         },
         "zh-Hant" : {
@@ -310318,7 +310318,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用 Workspaces 前请先设置你的 Osaurus 身份。"
+            "value" : "使用工作区前请先设置你的 Osaurus 身份。"
           }
         },
         "zh-Hant" : {
@@ -311326,7 +311326,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "分享智能体"
+            "value" : "共享智能体"
           }
         },
         "zh-Hant" : {
@@ -321303,7 +321303,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "有些可以直接用你的账户登录。另一些需要 API 密钥：一串从服务商网站复制的长密码。"
+            "value" : "有些可以直接用你的账户登录。另一些需要 API 密钥：一串从提供商网站复制的长密码。"
           }
         },
         "zh-Hant" : {
@@ -343086,7 +343086,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "配对没有对应的提供方记录"
+            "value" : "配对没有对应的提供商记录"
           }
         },
         "zh-Hant" : {
@@ -346520,7 +346520,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法读取的数据库会被移至 ~/.osaurus/quarantine/（绝不会被删除），并创建一个全新的空记忆存储，以便记忆和搜索恢复正常。旧文件中的提炼事实和情景会保留在隔离区——如果你可能找回密钥，请先导出纯文本备份。"
+            "value" : "无法读取的数据库会被移至 ~/.osaurus/quarantine/（绝不会被删除），并创建一个全新的空记忆存储，以便记忆和搜索恢复正常。旧文件中的蒸馏事实和情景会保留在隔离区——如果你可能找回密钥，请先导出纯文本备份。"
           }
         },
         "zh-Hant" : {
@@ -347412,7 +347412,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Workspaces 服务暂时不可用。请重试。"
+            "value" : "工作区服务暂时不可用。请重试。"
           }
         },
         "zh-Hant" : {
@@ -347446,7 +347446,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Workspaces 服务拒绝了该请求。"
+            "value" : "工作区服务拒绝了该请求。"
           }
         },
         "zh-Hant" : {
@@ -347480,7 +347480,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Workspaces 服务返回了无效响应。请重试。"
+            "value" : "工作区服务返回了无效响应。请重试。"
           }
         },
         "zh-Hant" : {
@@ -351585,7 +351585,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此 Mac 已从备份恢复。请在“共享”→“设备”中输入助记词以读取其聊天。"
+            "value" : "此 Mac 已从备份恢复。请在“共享 → 设备”中输入恢复短语以读取聊天记录。"
           }
         },
         "zh-Hant" : {
@@ -362627,7 +362627,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "关闭 Osaurus 路由器？"
+            "value" : "关闭 Osaurus 路由？"
           }
         },
         "zh-Hant" : {
@@ -368465,7 +368465,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "放大图像"
+            "value" : "放大图片"
           }
         },
         "zh-Hant" : {
@@ -373115,7 +373115,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "视频由已连接的服务商生成，并按每次运行计费。开始前你需要确认价格。"
+            "value" : "视频由已连接的提供商生成，并按每次运行计费。开始前你需要确认价格。"
           }
         },
         "zh-Hant" : {
@@ -373517,7 +373517,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "查看恢复助记词"
+            "value" : "查看恢复短语"
           }
         },
         "zh-Hant" : {
@@ -375695,7 +375695,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在等待审批"
+            "value" : "等待批准"
           }
         },
         "zh-Hant" : {
@@ -376429,7 +376429,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在等待你的批准"
+            "value" : "等待你的批准"
           }
         },
         "zh-Hant" : {
@@ -377890,7 +377890,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法连接 Workspaces 服务。请检查网络连接后重试。"
+            "value" : "无法连接工作区服务。请检查网络连接后重试。"
           }
         },
         "zh-Hant" : {
@@ -386620,7 +386620,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "路由器尚未启用 Workspaces 认证。请稍后再试。"
+            "value" : "路由尚未启用工作区认证。请稍后再试。"
           }
         },
         "zh-Hant" : {
@@ -386660,7 +386660,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Workspaces 说明图"
+            "value" : "工作区说明图"
           }
         },
         "zh-Hant" : {
@@ -392921,7 +392921,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的密钥存储在这台 Mac 的钥匙串中，你的消息会发送给你连接的服务商。"
+            "value" : "你的密钥存储在这台 Mac 的钥匙串中，你的消息会发送给你连接的提供商。"
           }
         },
         "zh-Hant" : {
@@ -394102,7 +394102,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的恢复助记词"
+            "value" : "你的恢复短语"
           }
         },
         "zh-Hant" : {
@@ -394951,7 +394951,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "App 版本"
+            "value" : "应用版本"
           }
         },
         "zh-Hant" : {
