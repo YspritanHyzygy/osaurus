@@ -15059,7 +15059,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%d stayed on this Mac, %d left this Mac"
+            "value" : "%1$d 条留在此 Mac 上，%2$d 条离开此 Mac"
           }
         },
         "zh-Hant" : {
@@ -15158,7 +15158,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "1 model ready to use"
+            "value" : "1 个模型已就绪"
           }
         },
         "zh-Hant" : {
@@ -15226,7 +15226,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "1 provider, not connected"
+            "value" : "1 个提供商，未连接"
           }
         },
         "zh-Hant" : {
@@ -15260,7 +15260,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "1 table"
+            "value" : "1 张表"
           }
         },
         "zh-Hant" : {
@@ -15507,7 +15507,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "All Issues"
+            "value" : "全部问题"
           }
         },
         "zh-Hant" : {
@@ -15547,7 +15547,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "All skills"
+            "value" : "全部技能"
           }
         },
         "zh-Hant" : {
@@ -15581,7 +15581,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Approvals: %@"
+            "value" : "审批：%@"
           }
         },
         "zh-Hant" : {
@@ -15621,7 +15621,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Auto-discover off"
+            "value" : "自动发现已关闭"
           }
         },
         "zh-Hant" : {
@@ -15661,7 +15661,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Auto-discover on"
+            "value" : "自动发现已开启"
           }
         },
         "zh-Hant" : {
@@ -15729,7 +15729,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Can look at images"
+            "value" : "支持理解图片"
           }
         },
         "zh-Hant" : {
@@ -15769,7 +15769,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Can think step by step"
+            "value" : "支持分步思考"
           }
         },
         "zh-Hant" : {
@@ -15809,7 +15809,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Check your API key"
+            "value" : "请检查你的 API 密钥"
           }
         },
         "zh-Hant" : {
@@ -15843,7 +15843,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Check your internet connection, then try again."
+            "value" : "请检查网络连接后重试。"
           }
         },
         "zh-Hant" : {
@@ -15933,7 +15933,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Connected with your %@ API key"
+            "value" : "已使用你的 %@ API 密钥连接"
           }
         },
         "zh-Hant" : {
@@ -15973,7 +15973,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Connecting and fetching models…"
+            "value" : "正在连接并获取模型列表…"
           }
         },
         "zh-Hant" : {
@@ -16035,7 +16035,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Couldn't reach %@"
+            "value" : "无法连接到 %@"
           }
         },
         "zh-Hant" : {
@@ -16072,7 +16072,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Custom server at %@"
+            "value" : "位于 %@ 的自定义服务器"
           }
         },
         "zh-Hant" : {
@@ -16115,7 +16115,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Download %@ Instead"
+            "value" : "改为下载 %@"
           }
         },
         "zh-Hant" : {
@@ -16455,7 +16455,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "First letter of the name"
+            "value" : "名称首字母"
           }
         },
         "zh-Hant" : {
@@ -16597,7 +16597,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Inherited from %@: %@"
+            "value" : "继承自 %1$@：%2$@"
           }
         },
         "zh-Hant" : {
@@ -16631,7 +16631,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Inherited from the model or server: %@"
+            "value" : "继承自模型或服务端：%@"
           }
         },
         "zh-Hant" : {
@@ -16665,7 +16665,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "It's in Your Workflows whenever you need it."
+            "value" : "它已保存在“我的工作流”中，随时可用。"
           }
         },
         "zh-Hant" : {
@@ -16699,7 +16699,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "It's in Your Workflows. Choose a model in its setup before you run it."
+            "value" : "它已保存在“我的工作流”中。运行前请先在其设置中选择模型。"
           }
         },
         "zh-Hant" : {
@@ -16733,7 +16733,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Its models disappear from the model picker. You can add it again any time."
+            "value" : "它的模型会从模型选择器中移除，你随时可以重新添加。"
           }
         },
         "zh-Hant" : {
@@ -16841,7 +16841,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Longest read at once"
+            "value" : "单次最长阅读量"
           }
         },
         "zh-Hant" : {
@@ -16937,7 +16937,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Models shared from another Mac running Osaurus"
+            "value" : "来自局域网内另一台 Osaurus Mac 共享的模型"
           }
         },
         "zh-Hant" : {
@@ -17085,7 +17085,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Not Asking"
+            "value" : "不再询问"
           }
         },
         "zh-Hant" : {
@@ -17634,7 +17634,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Rather not download it?"
+            "value" : "不想下载？"
           }
         },
         "zh-Hant" : {
@@ -17724,7 +17724,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Reads about %@ pages at once"
+            "value" : "单次可阅读约 %@ 页"
           }
         },
         "zh-Hant" : {
@@ -17764,7 +17764,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ready to use in chat"
+            "value" : "可在聊天中使用"
           }
         },
         "zh-Hant" : {
@@ -17906,7 +17906,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Resize model details"
+            "value" : "调整模型详情区域大小"
           }
         },
         "zh-Hant" : {
@@ -17980,7 +17980,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Running on this Mac"
+            "value" : "运行在这台 Mac 上"
           }
         },
         "zh-Hant" : {
@@ -18017,7 +18017,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Saved on this Mac · syncs when another device is online"
+            "value" : "已保存在这台 Mac 上 · 其他设备在线时自动同步"
           }
         },
         "zh-Hant" : {
@@ -18139,7 +18139,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Show All %lld"
+            "value" : "显示全部 %lld 项"
           }
         },
         "zh-Hant" : {
@@ -18201,7 +18201,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Showing the %lld most recent of %lld chats."
+            "value" : "正在显示最近的 %1$lld 个聊天（共 %2$lld 个）。"
           }
         },
         "zh-Hant" : {
@@ -18241,7 +18241,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sign-in didn't finish"
+            "value" : "登录未完成"
           }
         },
         "zh-Hant" : {
@@ -18275,7 +18275,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sign-ins and API keys are kept in your Mac's Keychain."
+            "value" : "登录凭据和 API 密钥均保存在你 Mac 的钥匙串中。"
           }
         },
         "zh-Hant" : {
@@ -18315,7 +18315,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Signed in with your ChatGPT subscription"
+            "value" : "已使用你的 ChatGPT 订阅登录"
           }
         },
         "zh-Hant" : {
@@ -18355,7 +18355,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Signed in with your Grok subscription"
+            "value" : "已使用你的 Grok 订阅登录"
           }
         },
         "zh-Hant" : {
@@ -18389,7 +18389,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Signed in · 1 model ready"
+            "value" : "已登录 · 1 个模型已就绪"
           }
         },
         "zh-Hant" : {
@@ -18423,7 +18423,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Signed in · %lld models ready"
+            "value" : "已登录 · %lld 个模型已就绪"
           }
         },
         "zh-Hant" : {
@@ -18457,7 +18457,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Skipped. The workflow reads Needs setup until you choose a model in its setup."
+            "value" : "已跳过。在工作流设置中选好模型之前，该工作流会显示为“需要设置”。"
           }
         },
         "zh-Hant" : {
@@ -18872,7 +18872,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Think step by step"
+            "value" : "分步思考"
           }
         },
         "zh-Hant" : {
@@ -18906,7 +18906,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "This agent uses a remote model, so its schema (table names and column types) is sent with each request. Row data is not."
+            "value" : "此智能体使用远程模型，因此每次请求都会发送数据库结构（表名和列类型），但不会发送行数据。"
           }
         },
         "zh-Hant" : {
@@ -18940,7 +18940,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "This agent's commands run in its own isolated Linux environment."
+            "value" : "此智能体的命令运行在各自独立的 Linux 隔离环境中。"
           }
         },
         "zh-Hant" : {
@@ -18974,7 +18974,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "This workflow was made for %@"
+            "value" : "此工作流专为 %@ 设计"
           }
         },
         "zh-Hant" : {
@@ -19036,7 +19036,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Try again, or open Edit to check its settings."
+            "value" : "请重试，或打开“编辑”检查其设置。"
           }
         },
         "zh-Hant" : {
@@ -19076,7 +19076,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Turn All Off"
+            "value" : "全部关闭"
           }
         },
         "zh-Hant" : {
@@ -19116,7 +19116,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Turn All On"
+            "value" : "全部开启"
           }
         },
         "zh-Hant" : {
@@ -19156,7 +19156,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Turn off every tool in this group"
+            "value" : "关闭此分组中的所有工具"
           }
         },
         "zh-Hant" : {
@@ -19196,7 +19196,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Turn off to hide its models"
+            "value" : "关闭后隐藏其模型"
           }
         },
         "zh-Hant" : {
@@ -19236,7 +19236,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Turn on every tool in this group"
+            "value" : "开启此分组中的所有工具"
           }
         },
         "zh-Hant" : {
@@ -19276,7 +19276,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Turn on to use its models"
+            "value" : "开启后即可使用其模型"
           }
         },
         "zh-Hant" : {
@@ -19310,7 +19310,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Turned off, so its models are hidden in chat."
+            "value" : "已关闭，因此其模型在聊天中不可见。"
           }
         },
         "zh-Hant" : {
@@ -19434,7 +19434,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Use cloud models from OpenAI, Anthropic, Google and more alongside your local ones."
+            "value" : "在本地模型之外，同时使用 OpenAI、Anthropic、Google 等云端模型。"
           }
         },
         "zh-Hant" : {
@@ -19477,7 +19477,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Waiting for Browser…"
+            "value" : "正在等待浏览器…"
           }
         },
         "zh-Hant" : {
@@ -19759,7 +19759,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "You'll choose a model on the next screen."
+            "value" : "你将在下一步选择模型。"
           }
         },
         "zh-Hant" : {
@@ -19793,7 +19793,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Your sign-in with %@ has expired."
+            "value" : "你的 %@ 登录已过期。"
           }
         },
         "zh-Hant" : {
@@ -19827,7 +19827,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld connected · %@"
+            "value" : "已连接 %1$lld 个 · %2$@"
           }
         },
         "zh-Hant" : {
@@ -19861,7 +19861,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld more in Tables."
+            "value" : "“表格”中还有 %lld 项。"
           }
         },
         "zh-Hant" : {
@@ -19895,7 +19895,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld models ready to use"
+            "value" : "%lld 个模型已就绪"
           }
         },
         "zh-Hant" : {
@@ -19929,7 +19929,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ is added"
+            "value" : "已添加 %@"
           }
         },
         "zh-Hant" : {
@@ -19963,7 +19963,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld only for this agent"
+            "value" : "%lld 个仅限此智能体"
           }
         },
         "zh-Hant" : {
@@ -19997,7 +19997,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ connected but didn't offer any models."
+            "value" : "%@ 已连接，但未提供任何模型。"
           }
         },
         "zh-Hant" : {
@@ -20031,7 +20031,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ didn't accept the API key."
+            "value" : "%@ 未接受此 API 密钥。"
           }
         },
         "zh-Hant" : {
@@ -20065,7 +20065,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld of %lld connected · %lld models · %lld with manual models"
+            "value" : "已连接 %1$lld/%2$lld · %3$lld 个模型 · %4$lld 个含手动模型"
           }
         },
         "zh-Hant" : {
@@ -20133,7 +20133,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld providers, none connected"
+            "value" : "%lld 个提供商，均未连接"
           }
         },
         "zh-Hant" : {
@@ -20167,7 +20167,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld tables"
+            "value" : "%lld 张表"
           }
         },
         "zh-Hant" : {
@@ -20285,7 +20285,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "its suggested model"
+            "value" : "其推荐模型"
           }
         },
         "zh-Hant" : {
@@ -20353,7 +20353,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "~%@ pages"
+            "value" : "约 %@ 页"
           }
         },
         "zh-Hant" : {
@@ -144917,7 +144917,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Every channel message brings its conversation forward: the tab is selected and the chat window comes to the front (opening one if needed)."
+            "value" : "收到频道消息时会自动切到对应对话：选中其标签页并将聊天窗口置于最前（必要时自动打开）。"
           }
         },
         "zh-Hant" : {
@@ -154984,7 +154984,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Focus Chat on Incoming Messages"
+            "value" : "收到消息时切到对应聊天"
           }
         },
         "zh-Hant" : {
@@ -174774,7 +174774,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Incoming"
+            "value" : "收到消息"
           }
         },
         "zh-Hant" : {
@@ -403751,7 +403751,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Make default for %@"
+            "value" : "设为 %@ 的默认设置"
           }
         },
         "zh-Hant" : {
@@ -403785,7 +403785,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "New %@ chats start with %@."
+            "value" : "新的 %1$@ 聊天默认使用 %2$@。"
           }
         },
         "zh-Hant" : {
@@ -403819,7 +403819,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Chats on %@ start with %@ unless their agent sets its own reasoning."
+            "value" : "使用 %1$@ 的聊天默认启用 %2$@，除非对应智能体单独设置了推理选项。"
           }
         },
         "zh-Hant" : {
@@ -403853,7 +403853,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "**%@** in this chat only"
+            "value" : "仅在当前聊天中使用 **%@**"
           }
         },
         "zh-Hant" : {
@@ -403887,7 +403887,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Using your default for this model: **%@**"
+            "value" : "正在使用你为此模型设定的默认选项：**%@**"
           }
         },
         "zh-Hant" : {
@@ -403921,7 +403921,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Restore built-in (%@)"
+            "value" : "恢复内置默认（%@）"
           }
         },
         "zh-Hant" : {
@@ -403955,7 +403955,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Restore built-in"
+            "value" : "恢复内置默认"
           }
         },
         "zh-Hant" : {
@@ -403989,7 +403989,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Go back to the model's own reasoning default for every chat and agent that inherits it."
+            "value" : "为所有继承此设置的聊天和智能体恢复该模型自带的默认推理选项。"
           }
         },
         "zh-Hant" : {
@@ -404023,7 +404023,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Inherit uses the model's built-in default. To change it for every agent, save a chat's choice as the default from the chat model picker."
+            "value" : "“继承”会使用模型自带的默认设置。若想为所有智能体统一更改，请在聊天模型选择器中将某次聊天的选择设为默认。"
           }
         },
         "zh-Hant" : {
@@ -404057,7 +404057,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Inherit uses this model's saved default: %@. Change it from the chat model picker."
+            "value" : "“继承”会使用此模型已保存的默认设置：%@。可在聊天模型选择器中更改。"
           }
         },
         "zh-Hant" : {
@@ -404091,7 +404091,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Thinking Off"
+            "value" : "思考关闭"
           }
         },
         "zh-Hant" : {
@@ -404125,7 +404125,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Thinking On"
+            "value" : "思考开启"
           }
         },
         "zh-Hant" : {
@@ -404165,7 +404165,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ doesn't offer %@, so this agent now uses the model's default."
+            "value" : "%1$@ 不支持 %2$@，此智能体已改用模型默认设置。"
           }
         },
         "zh-Hant" : {
@@ -404205,7 +404205,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Reasoning reset for %@"
+            "value" : "已重置 %@ 的推理设置"
           }
         },
         "zh-Hant" : {
